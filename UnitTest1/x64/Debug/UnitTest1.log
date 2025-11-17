@@ -1,0 +1,11 @@
+﻿  UnitTest1.cpp
+     Создается библиотека D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 9\Lab_09_01\x64\Debug\UnitTest1.lib и объект D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 9\Lab_09_01\x64\Debug\UnitTest1.exp
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl nsSum::sum(void)" (?sum@nsSum@@YAXXZ) в функции "public: void __cdecl UnitTest1::UnitTest1::TestMethod1(void)" (?TestMethod1@UnitTest1@1@QEAAXXZ).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "int nsVar::n" (?n@nsVar@@3HA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::x" (?x@nsVar@@3NA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::x_p" (?x_p@nsVar@@3NA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::x_k" (?x_k@nsVar@@3NA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::dx" (?dx@nsVar@@3NA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::e" (?e@nsVar@@3NA).
+UnitTest1.obj : error LNK2001: неразрешенный внешний символ "double nsVar::s" (?s@nsVar@@3NA).
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 9\Lab_09_01\x64\Debug\UnitTest1.dll : fatal error LNK1120: неразрешенных внешних элементов: 8
